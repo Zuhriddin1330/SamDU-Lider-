@@ -1,0 +1,6 @@
+{
+  "name": "SamDU Lider 2.0",
+  "description": "Talabadan startapgacha ekotizimi: Iqtidoring ko'rinsin, g'oyang yashasin. Lider Pasporti, G'oya Birjasi, Homiylar Ko'prigi va Muammolar Banki.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
